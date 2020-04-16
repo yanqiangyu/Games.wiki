@@ -1,2 +1,4 @@
-Welcome to the Games wiki!
-===========================
+# Welcome to the Games wiki!
+
+***
+ 
